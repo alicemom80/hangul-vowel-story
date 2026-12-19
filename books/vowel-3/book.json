@@ -1,0 +1,315 @@
+{
+  "id": "vowel-3",
+  "title": "코끼리와 소리 보물 상자",
+  "series": "모음편",
+  "level": 3,
+  "ages": "4~6세",
+  "cover": "1.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "하마는 어떤 두 소리를 만나게 해서 '하'를 만들었지? 우리도 함께 말해 볼까?",
+      "page": 2
+    },
+    {
+      "text": "'고', '두', '부'를 만들 때 '오'와 '우'는 '그', '드', '브'의 옆에 놓였을까, 아래에 놓였을까?",
+      "page": 5
+    },
+    {
+      "text": "보물 상자 안에는 무엇이 들어 있었지? 친구들과 나눠 먹으면 어떤 기분일까?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "숲속 호수 옆을 걷던 코끼리는 반짝이는 나무 상자를 발견했어요. 상자에는 동그란 자물쇠가 여섯 개나 달려 있었지요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "우와, 보물 상자다! 그런데 자물쇠가 너무 많아!",
+          "audio": "voice/p1-1.mp3?v=6"
+        },
+        {
+          "speaker": "small",
+          "text": "소리 조각 두 개를 만나게 하면 자물쇠가 열릴 거야.",
+          "audio": "voice/p1-2.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "소리 조각을 만나게 한다고? 친구들에게 물어봐야겠어!",
+          "audio": "voice/p1-3.mp3?v=6"
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 두근두근, 첫 번째 소리 조각을 찾아 나섰어요. 누가 도와줄까요?",
+          "audio": "voice/p1-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "호숫가에서 하마가 하암~ 하고 커다랗게 하품하고 있었어요.",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "하마야, 소리 조각을 합쳐서 자물쇠를 열어야 해. 도와줄래?",
+          "audio": "voice/p2-1.mp3?v=6"
+        },
+        {
+          "speaker": "big",
+          "text": "물론이지! '흐' 소리와 '아' 소리를 만나게 해 봐. 흐… 아… 하!",
+          "audio": "voice/p2-2.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "'흐' 옆에 '아'를 놓으면 '하' 소리가 돼!",
+          "audio": "voice/p2-3.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 \"하!\" 하고 따라 말하자 딸깍! 첫 번째 자물쇠가 열렸어요.",
+          "audio": "voice/p2-4.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "열렸다! 이제 다섯 개 남았어!",
+          "audio": "voice/p2-5.mp3?v=6"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "나풀나풀, 나비가 꽃 사이에서 날아왔어요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "나비야, 다음 자물쇠도 열 수 있게 도와줘!",
+          "audio": "voice/p3-1.mp3?v=6"
+        },
+        {
+          "speaker": "small",
+          "text": "'느' 소리와 '아' 소리를 만나게 해 봐. 느… 아… 나!",
+          "audio": "voice/p3-2.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "'느' 옆에 '아'를 놓으면 '나' 소리가 돼. 나풀나풀 나는 나비처럼!",
+          "audio": "voice/p3-3.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 \"나!\" 하고 말하자 딸깍! 두 번째 자물쇠가 열렸어요. 나비의 날개가 햇빛에 반짝였어요.",
+          "audio": "voice/p3-4.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "두 개나 열었어! 친구와 함께하니 어렵지 않네.",
+          "audio": "voice/p3-5.mp3?v=6"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "사뿐사뿐, 사자가 빨간 사과를 들고 걸어왔어요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "사자야, 소리 조각을 합치는 걸 도와줘!",
+          "audio": "voice/p4-1.mp3?v=6"
+        },
+        {
+          "speaker": "big",
+          "text": "'스'와 '아'를 만나게 해 봐. 스… 아… 사!",
+          "audio": "voice/p4-2.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "'스' 옆에 '아'를 놓으면 '사' 소리가 돼. 사과도 '사'로 시작하지!",
+          "audio": "voice/p4-3.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "\"사!\" 코끼리가 소리 내자 딸깍! 세 번째 자물쇠가 열렸어요.",
+          "audio": "voice/p4-4.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "성공했으니 사과 한입! 냠냠!",
+          "audio": "voice/p4-5.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "나도 상자가 열리면 친구들과 나눠 먹고 싶어!",
+          "audio": "voice/p4-6.mp3?v=6"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "호수에서 푸우! 물줄기가 솟았어요. 고래가 고개를 쏙 내밀었지요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "고래야, 네 번째 자물쇠를 열어야 해. 도와줄래?",
+          "audio": "voice/p5-1.mp3?v=6"
+        },
+        {
+          "speaker": "big",
+          "text": "'그' 소리와 '오' 소리를 만나게 해 봐. 그… 오… 고!",
+          "audio": "voice/p5-2.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "이번엔 '오'를 '그' 아래에 놓아야 '고' 소리가 돼!",
+          "audio": "voice/p5-3.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 \"고!\" 하고 말하자 딸깍! 네 번째 자물쇠가 열렸어요. 고래가 기뻐서 푸우! 하고 물줄기를 뿜었어요.",
+          "audio": "voice/p5-4.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "물벼락은 살짝만! 이제 두 개 남았어!",
+          "audio": "voice/p5-5.mp3?v=6"
+        },
+        {
+          "speaker": "narrator",
+          "text": "상자 안에는 뭐가 들어 있을까요?",
+          "audio": "voice/p5-6.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "땅이 들썩들썩! 두더지가 흙을 털며 쏙 나왔어요.",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "두리번두리번… 무슨 일이야?",
+          "audio": "voice/p6-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "소리 조각을 합쳐서 자물쇠를 열고 있어!",
+          "audio": "voice/p6-2.mp3?v=6"
+        },
+        {
+          "speaker": "small",
+          "text": "'드'와 '우'를 만나게 해 봐. 드… 우… 두!",
+          "audio": "voice/p6-3.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "'우'를 '드' 아래에 놓으면 '두' 소리가 돼!",
+          "audio": "voice/p6-4.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 \"두!\" 하고 말하자 딸깍! 다섯 번째 자물쇠가 열렸어요.",
+          "audio": "voice/p6-5.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "땅속에서 열쇠를 찾는 것보다 훨씬 신나네!",
+          "audio": "voice/p6-6.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "나무 위에서 부엉부엉 소리가 들렸어요. 부엉이가 날개를 활짝 폈지요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "부엉이야, 마지막 자물쇠가 남았어. 도와줘!",
+          "audio": "voice/p7-1.mp3?v=6"
+        },
+        {
+          "speaker": "small",
+          "text": "'브'와 '우'를 만나게 해 봐. 브… 우… 부!",
+          "audio": "voice/p7-2.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "'우'를 '브' 아래에 놓으면 '부' 소리가 돼!",
+          "audio": "voice/p7-3.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 힘차게 \"부!\" 하고 말하자 딸깍! 마지막 자물쇠가 열렸어요.",
+          "audio": "voice/p7-4.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "상자가 덜컹덜컹 흔들렸어요. 친구들은 숨을 죽였어요.",
+          "audio": "voice/p7-5.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "하나, 둘, 셋… 이제 열려라!",
+          "audio": "voice/p7-6.mp3?v=6"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "덜컹! 뚜껑이 활짝 열리자 빨간 사과가 주르륵 빛났어요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "우와, 사과다! 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱! 딱 맞네!",
+          "audio": "voice/p8-1.mp3?v=6"
+        },
+        {
+          "speaker": "narrator",
+          "text": "하마, 나비, 사자, 고래, 두더지, 부엉이, 코끼리! 모두 한 알씩!",
+          "audio": "voice/p8-2.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "고마워! 하, 나, 사, 고, 두, 부! 소리가 모여 글자가 됐어!",
+          "audio": "voice/p8-3.mp3?v=6"
+        },
+        {
+          "speaker": "narrator",
+          "text": "소리도 웃음도 한데 모인 날, 코끼리 마음은 사과처럼 달콤했어요.",
+          "audio": "voice/p8-4.mp3"
+        }
+      ]
+    }
+  ]
+}
