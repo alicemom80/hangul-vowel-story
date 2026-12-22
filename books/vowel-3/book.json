@@ -32,17 +32,32 @@
         {
           "speaker": "elephant",
           "text": "우와, 보물 상자다! 그런데 자물쇠가 너무 많아!",
-          "audio": "voice/p1-1.mp3?v=6"
+          "audio": "voice/p1-1.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 30.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "small",
           "text": "소리 조각 두 개를 만나게 하면 자물쇠가 열릴 거야.",
-          "audio": "voice/p1-2.mp3"
+          "audio": "voice/p1-2.mp3",
+          "bubble": {
+            "x": 74.0,
+            "y": 25.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "소리 조각을 만나게 한다고? 친구들에게 물어봐야겠어!",
-          "audio": "voice/p1-3.mp3?v=6"
+          "audio": "voice/p1-3.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 36.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -62,17 +77,32 @@
         {
           "speaker": "elephant",
           "text": "하마야, 소리 조각을 합쳐서 자물쇠를 열어야 해. 도와줄래?",
-          "audio": "voice/p2-1.mp3?v=6"
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "물론이지! '흐' 소리와 '아' 소리를 만나게 해 봐. 흐… 아… 하!",
-          "audio": "voice/p2-2.mp3"
+          "audio": "voice/p2-2.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 36.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "'흐' 옆에 '아'를 놓으면 '하' 소리가 돼!",
-          "audio": "voice/p2-3.mp3"
+          "audio": "voice/p2-3.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 36.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -82,7 +112,12 @@
         {
           "speaker": "elephant",
           "text": "열렸다! 이제 다섯 개 남았어!",
-          "audio": "voice/p2-5.mp3?v=6"
+          "audio": "voice/p2-5.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 39.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -97,17 +132,32 @@
         {
           "speaker": "elephant",
           "text": "나비야, 다음 자물쇠도 열 수 있게 도와줘!",
-          "audio": "voice/p3-1.mp3?v=6"
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "small",
           "text": "'느' 소리와 '아' 소리를 만나게 해 봐. 느… 아… 나!",
-          "audio": "voice/p3-2.mp3"
+          "audio": "voice/p3-2.mp3",
+          "bubble": {
+            "x": 76.0,
+            "y": 33.0,
+            "tail": "up"
+          }
         },
         {
           "speaker": "small",
           "text": "'느' 옆에 '아'를 놓으면 '나' 소리가 돼. 나풀나풀 나는 나비처럼!",
-          "audio": "voice/p3-3.mp3"
+          "audio": "voice/p3-3.mp3",
+          "bubble": {
+            "x": 76.0,
+            "y": 33.0,
+            "tail": "up"
+          }
         },
         {
           "speaker": "narrator",
@@ -117,7 +167,12 @@
         {
           "speaker": "elephant",
           "text": "두 개나 열었어! 친구와 함께하니 어렵지 않네.",
-          "audio": "voice/p3-5.mp3?v=6"
+          "audio": "voice/p3-5.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 39.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -132,17 +187,32 @@
         {
           "speaker": "elephant",
           "text": "사자야, 소리 조각을 합치는 걸 도와줘!",
-          "audio": "voice/p4-1.mp3?v=6"
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "'스'와 '아'를 만나게 해 봐. 스… 아… 사!",
-          "audio": "voice/p4-2.mp3"
+          "audio": "voice/p4-2.mp3",
+          "bubble": {
+            "x": 70.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "'스' 옆에 '아'를 놓으면 '사' 소리가 돼. 사과도 '사'로 시작하지!",
-          "audio": "voice/p4-3.mp3"
+          "audio": "voice/p4-3.mp3",
+          "bubble": {
+            "x": 70.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -152,12 +222,22 @@
         {
           "speaker": "big",
           "text": "성공했으니 사과 한입! 냠냠!",
-          "audio": "voice/p4-5.mp3"
+          "audio": "voice/p4-5.mp3",
+          "bubble": {
+            "x": 70.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "나도 상자가 열리면 친구들과 나눠 먹고 싶어!",
-          "audio": "voice/p4-6.mp3?v=6"
+          "audio": "voice/p4-6.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 40.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -172,17 +252,32 @@
         {
           "speaker": "elephant",
           "text": "고래야, 네 번째 자물쇠를 열어야 해. 도와줄래?",
-          "audio": "voice/p5-1.mp3?v=6"
+          "audio": "voice/p5-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "'그' 소리와 '오' 소리를 만나게 해 봐. 그… 오… 고!",
-          "audio": "voice/p5-2.mp3"
+          "audio": "voice/p5-2.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 36.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "이번엔 '오'를 '그' 아래에 놓아야 '고' 소리가 돼!",
-          "audio": "voice/p5-3.mp3"
+          "audio": "voice/p5-3.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 36.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -192,7 +287,12 @@
         {
           "speaker": "elephant",
           "text": "물벼락은 살짝만! 이제 두 개 남았어!",
-          "audio": "voice/p5-5.mp3?v=6"
+          "audio": "voice/p5-5.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 40.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -212,22 +312,42 @@
         {
           "speaker": "small",
           "text": "두리번두리번… 무슨 일이야?",
-          "audio": "voice/p6-1.mp3"
+          "audio": "voice/p6-1.mp3",
+          "bubble": {
+            "x": 28.0,
+            "y": 35.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "소리 조각을 합쳐서 자물쇠를 열고 있어!",
-          "audio": "voice/p6-2.mp3?v=6"
+          "audio": "voice/p6-2.mp3?v=6",
+          "bubble": {
+            "x": 68.0,
+            "y": 48.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "small",
           "text": "'드'와 '우'를 만나게 해 봐. 드… 우… 두!",
-          "audio": "voice/p6-3.mp3"
+          "audio": "voice/p6-3.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 50.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "small",
           "text": "'우'를 '드' 아래에 놓으면 '두' 소리가 돼!",
-          "audio": "voice/p6-4.mp3"
+          "audio": "voice/p6-4.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 50.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -237,7 +357,12 @@
         {
           "speaker": "small",
           "text": "땅속에서 열쇠를 찾는 것보다 훨씬 신나네!",
-          "audio": "voice/p6-6.mp3"
+          "audio": "voice/p6-6.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 50.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -252,17 +377,32 @@
         {
           "speaker": "elephant",
           "text": "부엉이야, 마지막 자물쇠가 남았어. 도와줘!",
-          "audio": "voice/p7-1.mp3?v=6"
+          "audio": "voice/p7-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "small",
           "text": "'브'와 '우'를 만나게 해 봐. 브… 우… 부!",
-          "audio": "voice/p7-2.mp3"
+          "audio": "voice/p7-2.mp3",
+          "bubble": {
+            "x": 76.0,
+            "y": 30.0,
+            "tail": "up"
+          }
         },
         {
           "speaker": "small",
           "text": "'우'를 '브' 아래에 놓으면 '부' 소리가 돼!",
-          "audio": "voice/p7-3.mp3"
+          "audio": "voice/p7-3.mp3",
+          "bubble": {
+            "x": 76.0,
+            "y": 30.0,
+            "tail": "up"
+          }
         },
         {
           "speaker": "narrator",
@@ -277,7 +417,12 @@
         {
           "speaker": "elephant",
           "text": "하나, 둘, 셋… 이제 열려라!",
-          "audio": "voice/p7-6.mp3?v=6"
+          "audio": "voice/p7-6.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 40.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -292,7 +437,12 @@
         {
           "speaker": "elephant",
           "text": "우와, 사과다! 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱! 딱 맞네!",
-          "audio": "voice/p8-1.mp3?v=6"
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 35.0,
+            "y": 31.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -302,7 +452,12 @@
         {
           "speaker": "elephant",
           "text": "고마워! 하, 나, 사, 고, 두, 부! 소리가 모여 글자가 됐어!",
-          "audio": "voice/p8-3.mp3?v=6"
+          "audio": "voice/p8-3.mp3?v=6",
+          "bubble": {
+            "x": 65.0,
+            "y": 31.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",

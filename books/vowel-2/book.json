@@ -23,7 +23,6 @@
   "pages": [
     {
       "image": "1.webp",
-      "big": "ㅏ",
       "clips": [
         {
           "speaker": "narrator",
@@ -33,7 +32,12 @@
         {
           "speaker": "elephant",
           "text": "어? 별 조각인가? 만져 봐도 될까?",
-          "audio": "voice/p1-1.mp3?v=6"
+          "audio": "voice/p1-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 27,
+            "x": 48
+          }
         },
         {
           "speaker": "narrator",
@@ -43,38 +47,59 @@
         {
           "speaker": "elephant",
           "text": "소리 놀이? 어떻게 하는 거지?",
-          "audio": "voice/p1-3.mp3?v=6"
+          "audio": "voice/p1-3.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 27,
+            "x": 48
+          }
         }
       ]
     },
     {
       "image": "2.webp",
-      "big": "ㅏ  →  ㅑ",
       "clips": [
         {
           "speaker": "narrator",
           "text": "코끼리가 \"아!\" 하고 소리 내자 하늘에 '아' 글자가 반짝 떠올랐어요.",
-          "audio": "voice/p2-0.mp3"
+          "audio": "voice/p2-0.mp3",
+          "vowel": "ㅏ"
         },
         {
           "speaker": "elephant",
           "text": "아! 여기에 짧은 막대를 하나 더하면?",
-          "audio": "voice/p2-1.mp3?v=6"
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 34,
+            "x": 28
+          }
         },
         {
           "speaker": "narrator",
           "text": "반짝! '아'에 막대가 붙어 '야'가 되었어요. 산봉우리에서 야호 소리가 들리더니 야크가 폴짝 나타났어요.",
-          "audio": "voice/p2-2.mp3"
+          "audio": "voice/p2-2.mp3",
+          "vowel": "ㅑ"
         },
         {
           "speaker": "big",
           "text": "야호! 나는 야크야. 야금야금 풀을 먹다가 소리를 듣고 왔지!",
-          "audio": "voice/p2-3.mp3"
+          "audio": "voice/p2-3.mp3",
+          "bubble": {
+            "tail": "up",
+            "y": 51,
+            "x": 76
+          }
         },
         {
           "speaker": "elephant",
           "text": "우와! 막대 하나로 소리가 바뀌고 친구도 나타났어!",
-          "audio": "voice/p2-4.mp3?v=6"
+          "audio": "voice/p2-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 34,
+            "x": 28
+          }
         },
         {
           "speaker": "narrator",
@@ -85,73 +110,115 @@
     },
     {
       "image": "3.webp",
-      "big": "ㅓ  →  ㅕ",
       "clips": [
         {
           "speaker": "narrator",
           "text": "이번에는 코끼리가 \"어!\" 하고 외쳤어요. 하늘에 '어' 글자가 둥실 떠올랐지요.",
-          "audio": "voice/p3-0.mp3"
+          "audio": "voice/p3-0.mp3",
+          "vowel": "ㅓ"
         },
         {
           "speaker": "elephant",
           "text": "여기에 짧은 막대를 하나 더!",
-          "audio": "voice/p3-1.mp3?v=6"
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 25,
+            "x": 27
+          }
         },
         {
           "speaker": "narrator",
           "text": "반짝! '어'가 '여'로 바뀌자 구름 언덕에서 염소가 폴짝폴짝 뛰어왔어요.",
-          "audio": "voice/p3-2.mp3"
+          "audio": "voice/p3-2.mp3",
+          "vowel": "ㅕ"
         },
         {
           "speaker": "small",
           "text": "여기야, 여기! 나는 염소야! 여기저기 뛰어다니는 게 제일 좋아!",
-          "audio": "voice/p3-3.mp3"
+          "audio": "voice/p3-3.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 26,
+            "x": 75
+          }
         },
         {
           "speaker": "elephant",
           "text": "너는 가만히 서 있는 게 더 어렵겠다!",
-          "audio": "voice/p3-4.mp3?v=6"
+          "audio": "voice/p3-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 25,
+            "x": 27
+          }
         },
         {
           "speaker": "small",
           "text": "맞아! 폴짝, 폴짝!",
-          "audio": "voice/p3-5.mp3"
+          "audio": "voice/p3-5.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 26,
+            "x": 75
+          }
         }
       ]
     },
     {
       "image": "4.webp",
-      "big": "ㅗ  →  ㅛ",
       "clips": [
         {
           "speaker": "narrator",
           "text": "코끼리가 \"오!\" 하고 소리 내자 '오' 글자가 반짝 나타났어요.",
-          "audio": "voice/p4-0.mp3"
+          "audio": "voice/p4-0.mp3",
+          "vowel": "ㅗ"
         },
         {
           "speaker": "elephant",
           "text": "오! 짧은 막대 하나 더!",
-          "audio": "voice/p4-1.mp3?v=6"
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 28,
+            "x": 25
+          }
         },
         {
           "speaker": "narrator",
           "text": "반짝! '오'가 '요'로 변했어요. 작은 용이 구름 사이를 요리조리 날아왔지요.",
-          "audio": "voice/p4-2.mp3"
+          "audio": "voice/p4-2.mp3",
+          "vowel": "ㅛ"
         },
         {
           "speaker": "big",
           "text": "요! 나는 용이야! 용감하게 하늘을 지키지!",
-          "audio": "voice/p4-3.mp3"
+          "audio": "voice/p4-3.mp3",
+          "bubble": {
+            "tail": "up",
+            "y": 48,
+            "x": 77
+          }
         },
         {
           "speaker": "elephant",
           "text": "정말 용감해? 저 구름 터널도 지나갈 수 있어?",
-          "audio": "voice/p4-4.mp3?v=6"
+          "audio": "voice/p4-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 28,
+            "x": 25
+          }
         },
         {
           "speaker": "big",
           "text": "물론이지! 후우~ 따뜻한 바람으로 길을 열어 줄게!",
-          "audio": "voice/p4-5.mp3"
+          "audio": "voice/p4-5.mp3",
+          "bubble": {
+            "tail": "up",
+            "y": 48,
+            "x": 77
+          }
         },
         {
           "speaker": "narrator",
@@ -162,32 +229,48 @@
     },
     {
       "image": "5.webp",
-      "big": "ㅜ  →  ㅠ",
       "clips": [
         {
           "speaker": "narrator",
           "text": "코끼리가 \"우!\" 하고 외치자 '우' 글자가 떠올랐어요.",
-          "audio": "voice/p5-0.mp3"
+          "audio": "voice/p5-0.mp3",
+          "vowel": "ㅜ"
         },
         {
           "speaker": "elephant",
           "text": "짧은 막대 하나 더!",
-          "audio": "voice/p5-1.mp3?v=6"
+          "audio": "voice/p5-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 42,
+            "x": 31
+          }
         },
         {
           "speaker": "narrator",
           "text": "반짝! '우'가 '유'로 바뀌었어요. 유리처럼 반짝이는 뿔을 가진 유니콘이 무지개 위를 달려왔지요.",
-          "audio": "voice/p5-2.mp3"
+          "audio": "voice/p5-2.mp3",
+          "vowel": "ㅠ"
         },
         {
           "speaker": "small",
           "text": "유! 나는 유니콘이야! 내 뿔이 반짝이지?",
-          "audio": "voice/p5-3.mp3"
+          "audio": "voice/p5-3.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 17,
+            "x": 75
+          }
         },
         {
           "speaker": "elephant",
           "text": "정말 예쁘다! 어? 그런데 막대가 쑥쑥 길어지고 있어!",
-          "audio": "voice/p5-4.mp3?v=6"
+          "audio": "voice/p5-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 42,
+            "x": 31
+          }
         },
         {
           "speaker": "narrator",
@@ -198,37 +281,58 @@
     },
     {
       "image": "6.webp",
-      "big": "ㅏ  →  ㅐ",
       "clips": [
         {
           "speaker": "narrator",
           "text": "코끼리는 \"아!\" 하고 외치며 길어진 막대를 '아'에 가져다 댔어요.",
-          "audio": "voice/p6-0.mp3"
+          "audio": "voice/p6-0.mp3",
+          "vowel": "ㅏ"
         },
         {
           "speaker": "elephant",
           "text": "이번엔 긴 막대 하나 더!",
-          "audio": "voice/p6-1.mp3?v=6"
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 24,
+            "x": 31
+          }
         },
         {
           "speaker": "narrator",
           "text": "반짝! '아'가 '애'로 바뀌자 풀잎 위에서 애벌레가 꿈틀꿈틀 나타났어요.",
-          "audio": "voice/p6-2.mp3"
+          "audio": "voice/p6-2.mp3",
+          "vowel": "ㅐ"
         },
         {
           "speaker": "small",
           "text": "애! 나는 애벌레야. 천천히 가지만 열심히 가는 중이야!",
-          "audio": "voice/p6-3.mp3"
+          "audio": "voice/p6-3.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 65,
+            "x": 76
+          }
         },
         {
           "speaker": "elephant",
           "text": "어디까지 가는 거야?",
-          "audio": "voice/p6-4.mp3?v=6"
+          "audio": "voice/p6-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 24,
+            "x": 31
+          }
         },
         {
           "speaker": "small",
           "text": "저 무지개 끝까지! 조금씩 가면 도착할 수 있어.",
-          "audio": "voice/p6-5.mp3"
+          "audio": "voice/p6-5.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 65,
+            "x": 76
+          }
         },
         {
           "speaker": "narrator",
@@ -238,43 +342,69 @@
         {
           "speaker": "elephant",
           "text": "힘내, 애벌레야! 천천히 가도 괜찮아!",
-          "audio": "voice/p6-7.mp3?v=6"
+          "audio": "voice/p6-7.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 24,
+            "x": 31
+          }
         }
       ]
     },
     {
       "image": "7.webp",
-      "big": "ㅓ  →  ㅔ",
       "clips": [
         {
           "speaker": "narrator",
           "text": "마지막으로 코끼리가 \"어!\" 하고 외쳤어요. '어' 글자가 반짝 떠오르자 긴 막대를 살짝 붙였지요.",
-          "audio": "voice/p7-0.mp3"
+          "audio": "voice/p7-0.mp3",
+          "vowel": "ㅓ"
         },
         {
           "speaker": "elephant",
           "text": "긴 막대 하나 더!",
-          "audio": "voice/p7-1.mp3?v=6"
+          "audio": "voice/p7-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 25,
+            "x": 26
+          }
         },
         {
           "speaker": "narrator",
           "text": "반짝! '어'가 '에'로 바뀌었어요. 에메랄드빛 알을 품은 에뮤가 달려왔어요.",
-          "audio": "voice/p7-2.mp3"
+          "audio": "voice/p7-2.mp3",
+          "vowel": "ㅔ"
         },
         {
           "speaker": "small",
           "text": "에헤헤! 나는 에뮤야. 이 알을 아주 소중히 돌보고 있어.",
-          "audio": "voice/p7-3.mp3"
+          "audio": "voice/p7-3.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 65,
+            "x": 77
+          }
         },
         {
           "speaker": "elephant",
           "text": "알이 깨지지 않게 조심조심 안고 있구나!",
-          "audio": "voice/p7-4.mp3?v=6"
+          "audio": "voice/p7-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 25,
+            "x": 26
+          }
         },
         {
           "speaker": "small",
           "text": "맞아. 소중한 건 살살, 따뜻하게!",
-          "audio": "voice/p7-5.mp3"
+          "audio": "voice/p7-5.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 65,
+            "x": 77
+          }
         },
         {
           "speaker": "narrator",
@@ -285,7 +415,6 @@
     },
     {
       "image": "8.webp",
-      "big": "ㅑ · ㅕ · ㅛ · ㅠ · ㅐ · ㅔ",
       "clips": [
         {
           "speaker": "narrator",
@@ -295,12 +424,30 @@
         {
           "speaker": "elephant",
           "text": "짧은 막대와 긴 막대로 소리가 달라졌어! 우리 함께 불러 보자!",
-          "audio": "voice/p8-1.mp3?v=6"
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 36,
+            "x": 50
+          }
         },
         {
           "speaker": "small",
           "text": "야~ 여~ 요~ 유~ 애~ 에~!",
-          "audio": "voice/p8-2.mp3"
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "tail": "down",
+            "y": 23,
+            "x": 50
+          },
+          "vowels": [
+            "ㅑ",
+            "ㅕ",
+            "ㅛ",
+            "ㅠ",
+            "ㅐ",
+            "ㅔ"
+          ]
         },
         {
           "speaker": "narrator",
@@ -310,7 +457,12 @@
         {
           "speaker": "elephant",
           "text": "소리가 바뀌니까 새로운 친구도 만날 수 있네! 다음엔 어떤 소리 놀이를 할까?",
-          "audio": "voice/p8-4.mp3?v=6"
+          "audio": "voice/p8-4.mp3?v=6",
+          "bubble": {
+            "tail": "down",
+            "y": 36,
+            "x": 50
+          }
         },
         {
           "speaker": "narrator",

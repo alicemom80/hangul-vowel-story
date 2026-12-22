@@ -37,7 +37,12 @@
         {
           "speaker": "elephant",
           "text": "어어? 딸꾹질이 왜 나오지? 간식 먹기도 전에 딸꾹!",
-          "audio": "voice/p1-2.mp3?v=6"
+          "audio": "voice/p1-2.mp3?v=6",
+          "bubble": {
+            "x": 30.0,
+            "y": 32.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -57,17 +62,32 @@
         {
           "speaker": "elephant",
           "text": "악어야, 딸꾹질이 멈추질 않아. 도와줘!",
-          "audio": "voice/p2-1.mp3?v=6"
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "입을 크게 벌려 봐! 아~ 하고 시원하게!",
-          "audio": "voice/p2-2.mp3"
+          "audio": "voice/p2-2.mp3",
+          "bubble": {
+            "x": 75.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "아아아~! 딸꾹!",
-          "audio": "voice/p2-3.mp3?v=6"
+          "audio": "voice/p2-3.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 38.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -77,7 +97,12 @@
         {
           "speaker": "big",
           "text": "음… 입은 정말 크게 벌렸는데 말이야!",
-          "audio": "voice/p2-5.mp3"
+          "audio": "voice/p2-5.mp3",
+          "bubble": {
+            "x": 75.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -92,17 +117,32 @@
         {
           "speaker": "elephant",
           "text": "얼룩말아, 이번엔 네 방법을 알려 줘!",
-          "audio": "voice/p3-1.mp3?v=6"
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "big",
           "text": "어~ 하고 숨을 길게 내쉬어 봐. 어어어~",
-          "audio": "voice/p3-2.mp3"
+          "audio": "voice/p3-2.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "어어어~ 딸꾹!",
-          "audio": "voice/p3-3.mp3?v=6"
+          "audio": "voice/p3-3.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 38.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -112,7 +152,12 @@
         {
           "speaker": "big",
           "text": "어라? 내 숨소리보다 딸꾹 소리가 더 크네!",
-          "audio": "voice/p3-5.mp3"
+          "audio": "voice/p3-5.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -127,12 +172,22 @@
         {
           "speaker": "small",
           "text": "오~ 하고 입을 동그랗게 만들어 봐! 오오오~",
-          "audio": "voice/p4-1.mp3"
+          "audio": "voice/p4-1.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "오오오~ 딸꾹!",
-          "audio": "voice/p4-2.mp3?v=6"
+          "audio": "voice/p4-2.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 35.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -142,7 +197,12 @@
         {
           "speaker": "small",
           "text": "꽥! 깜짝이야! 딸꾹 소리가 물장구 소리인 줄 알았어!",
-          "audio": "voice/p4-4.mp3"
+          "audio": "voice/p4-4.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 34.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -157,12 +217,22 @@
         {
           "speaker": "small",
           "text": "입술을 앞으로 쭉 내밀고 우~ 해 봐! 우우우~",
-          "audio": "voice/p5-1.mp3"
+          "audio": "voice/p5-1.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 40.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "우우우~ 딸꾹!",
-          "audio": "voice/p5-2.mp3?v=6"
+          "audio": "voice/p5-2.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 35.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -172,7 +242,12 @@
         {
           "speaker": "small",
           "text": "앗, 물방울 모자다! 그런데 딸꾹질은 아직이네.",
-          "audio": "voice/p5-4.mp3"
+          "audio": "voice/p5-4.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 40.0,
+            "tail": "down"
+          }
         }
       ]
     },
@@ -187,12 +262,22 @@
         {
           "speaker": "small",
           "text": "이번엔 으~ 하고 입을 옆으로 늘려 봐! 으쌰으쌰!",
-          "audio": "voice/p6-1.mp3"
+          "audio": "voice/p6-1.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 40.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "으으으~ 딸꾹…",
-          "audio": "voice/p6-2.mp3?v=6"
+          "audio": "voice/p6-2.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 35.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -202,7 +287,12 @@
         {
           "speaker": "elephant",
           "text": "친구들이 다 도와줬는데… 아직도 딸꾹질이야.",
-          "audio": "voice/p6-4.mp3?v=6"
+          "audio": "voice/p6-4.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 38.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -227,12 +317,22 @@
         {
           "speaker": "small",
           "text": "코끼리야, 나랑 이~ 하고 웃어 보자! 이이이~",
-          "audio": "voice/p7-1.mp3"
+          "audio": "voice/p7-1.mp3",
+          "bubble": {
+            "x": 72.0,
+            "y": 37.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "elephant",
           "text": "이이이~ 하하하!",
-          "audio": "voice/p7-2.mp3?v=6"
+          "audio": "voice/p7-2.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 35.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -242,7 +342,12 @@
         {
           "speaker": "elephant",
           "text": "어? 딸꾹질이 멈췄어!",
-          "audio": "voice/p7-4.mp3?v=6"
+          "audio": "voice/p7-4.mp3?v=6",
+          "bubble": {
+            "x": 28.0,
+            "y": 38.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",
@@ -262,12 +367,22 @@
         {
           "speaker": "elephant",
           "text": "도와줘서 고마워! 우리 입 모양을 바꿔 가며 말해 볼까?",
-          "audio": "voice/p8-1.mp3?v=6"
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 32.0,
+            "y": 30.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "small",
           "text": "아~ 어~ 오~ 우~ 으~ 이~!",
-          "audio": "voice/p8-2.mp3"
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "x": 66.0,
+            "y": 30.0,
+            "tail": "down"
+          }
         },
         {
           "speaker": "narrator",

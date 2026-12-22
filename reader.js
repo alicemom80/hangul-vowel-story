@@ -147,17 +147,17 @@ function nudgeApart(box, others, bounds, anchor, tail) {
   const { width, height } = box;
   let { left, top } = box;
   const fits = (l, t) => l >= bounds.left && t >= bounds.top && l + width <= bounds.right && t + height <= bounds.bottom;
-  const reaches = (l, t) => (tail === "down"
+  const reaches = (l, t) => (tail === "down" || tail === "up"
     ? anchor.x >= l + 24 && anchor.x <= l + width - 24
     : anchor.y >= t + 20 && anchor.y <= t + height - 20);
   others.forEach((other) => {
     if (!touches({ left, top, width, height }, other)) return;
     // 머리 위(down)는 옆이나 위로, 옆(left·right)은 위아래로만 비킨다. 캐릭터를 가리거나 꼬리가 캐릭터를 놓치는 자리는 쓰지 않는다.
-    const sideways = tail === "down"
+    const sideways = tail === "down" || tail === "up"
       ? [other.left - BUBBLE_GAP - width, other.left + other.width + BUBBLE_GAP].map((l) => [l, top])
       : [];
     const upDown = [other.top - BUBBLE_GAP - height, other.top + other.height + BUBBLE_GAP]
-      .filter((t) => tail !== "down" || t < top)
+      .filter((t) => tail === "down" ? t < top : tail === "up" ? t > top : true)
       .map((t) => [left, t]);
     const distance = ([l, t]) => Math.abs(l - left) + Math.abs(t - top);
     const [best] = [...sideways, ...upDown]
@@ -184,6 +184,7 @@ function placeBubble(entry, others) {
   const { width, height } = el.getBoundingClientRect();
   let left = anchor.x - width / 2;
   let top = anchor.y - height - TAIL_GAP;
+  if (tail === "up") top = anchor.y + TAIL_GAP;
   if (tail === "left") { left = anchor.x + TAIL_GAP; top = anchor.y - height / 2; }
   if (tail === "right") { left = anchor.x - width - TAIL_GAP; top = anchor.y - height / 2; }
   const bounds = {
@@ -193,7 +194,7 @@ function placeBubble(entry, others) {
   left = clamp(left, bounds.left, bounds.right - width);
   top = clamp(top, bounds.top, bounds.bottom - height);
   ({ left, top } = nudgeApart({ left, top, width, height }, others, bounds, anchor, tail));
-  const tailPos = tail === "down" ? clamp(anchor.x - left, 24, width - 24) : clamp(anchor.y - top, 20, height - 20);
+  const tailPos = tail === "down" || tail === "up" ? clamp(anchor.x - left, 24, width - 24) : clamp(anchor.y - top, 20, height - 20);
 
   el.style.left = `${left}px`;
   el.style.top = `${top}px`;
@@ -227,7 +228,7 @@ function breakAtSentences(el) {
 
 function showBubble(clip, index) {
   const tallSpeakers = new Set(["big", "giraffe", "brachio", "ptera", "trex"]);
-  const at = clip.bubble ?? { x: clip.speaker === "elephant" ? 24 : 76, y: tallSpeakers.has(clip.speaker) ? 46 : 66, tail: "down" };
+  const at = clip.bubble ?? { x: clip.speaker === "elephant" ? 24 : 76, y: tallSpeakers.has(clip.speaker) ? 42 : 54, tail: "down" };
   // 같은 캐릭터(거의 같은 자리)가 다시 말하면, 그 캐릭터의 앞 말풍선은 새 말로 바꾼다
   bubbles = bubbles.filter((bubble) => {
     const same = at && bubble.at
@@ -251,8 +252,41 @@ function showBubble(clip, index) {
 }
 
 // 지금 소리 나는 줄을 보여 준다: 해설은 아래 글에 표시, 말은 말풍선으로 하나씩 더해 간다
+function positionVowel() {
+  if (els.big.hidden) return;
+  const stage = els.stage.getBoundingClientRect();
+  const image = els.pageImg.getBoundingClientRect();
+  if (!image.width || !image.height) return;
+  els.big.style.left = `${image.left - stage.left + image.width / 2}px`;
+  els.big.style.top = `${image.top - stage.top + image.height * 0.04}px`;
+}
+
+function showVowel(clip, progress = 0) {
+  if (book?.id !== "vowel-2") return;
+  const values = Array.isArray(clip.vowels) ? clip.vowels : (clip.vowel ? [clip.vowel] : []);
+  if (!values.length) {
+    els.big.hidden = true;
+    els.big.classList.remove("stage__big--sparkle");
+    return;
+  }
+  const index = Math.min(values.length - 1, Math.floor(Math.max(0, progress) * values.length));
+  const value = values[index];
+  const changed = els.big.textContent !== value || els.big.hidden;
+  els.big.textContent = value;
+  els.big.hidden = false;
+  els.big.classList.add("stage__big--sky");
+  if (changed) {
+    els.big.classList.remove("stage__big--sparkle");
+    void els.big.offsetWidth;
+    els.big.classList.add("stage__big--sparkle");
+  }
+  if (els.pageImg.complete && els.pageImg.naturalWidth) positionVowel();
+  else els.pageImg.addEventListener("load", positionVowel, { once: true });
+}
+
 function showClip(clips, index) {
   const clip = clips[index];
+  showVowel(clip);
   if (clip.speaker === NARRATOR) {
     showCaption(clip.text, index);
   } else {
@@ -280,6 +314,7 @@ function splitSentences(text) {
 const silentMs = (text) => clamp(text.length * SILENT_MS_PER_CHAR, SILENT_MIN_MS, SILENT_MAX_MS);
 
 function showCaption(text, index) {
+  text = text.trim().replace(/^[“"‘]/u, "").replace(/[”"’]$/u, "");
   els.lines.replaceChildren(createLine({ speaker: NARRATOR, text }, index));
   els.lines.hidden = false;
   breakAtSentences(els.lines.firstElementChild);
@@ -290,6 +325,7 @@ function showCaption(text, index) {
 function showClipOne(clips, index, text) {
   bubbles.forEach((bubble) => bubble.el.classList.add("bubble--old"));
   const clip = clips[index];
+  showVowel(clip);
   if (clip.speaker === NARRATOR) {
     showCaption(text, index);
   } else {
@@ -314,8 +350,10 @@ async function playSynced(clips, index, parts, mine) {
   let shown = 0;
   showClipOne(clips, index, parts[0]);
   player.ontimeupdate = () => {
-    if (mine !== runId || parts.length < 2 || !player.duration) return;
+    if (mine !== runId || !player.duration) return;
     const fraction = player.currentTime / player.duration;
+    showVowel(clips[index], fraction);
+    if (parts.length < 2) return;
     let sum = 0;
     const found = parts.findIndex((part) => { sum += part.length / total; return fraction < sum; });
     const target = found === -1 ? parts.length - 1 : found;
@@ -344,6 +382,7 @@ async function playOneByOne(clips, start, mine) {
       return false;
     }
     if (clips[i].speaker !== NARRATOR) removeBubble(i);
+    if (clips[i].vowel || clips[i].vowels) els.big.hidden = true;
     await sleep(gapAfter(clips, i));
     if (mine !== runId) return false;
   }
@@ -362,6 +401,7 @@ async function playAll(clips, start, mine) {
       return false;
     }
     if (clips[i].speaker !== NARRATOR) removeBubble(i);
+    if (clips[i].vowel || clips[i].vowels) els.big.hidden = true;
     await sleep(gapAfter(clips, i));
     if (mine !== runId) return false;
   }
@@ -407,11 +447,8 @@ function drawPage() {
     els.lines.replaceChildren(); // 한 줄씩 보기: 읽을 때 한 문장씩 채운다
     els.lines.hidden = true;
   } else {
-    const narrations = current.clips
-      .map((clip, index) => ({ clip, index }))
-      .filter(({ clip }) => clip.speaker === NARRATOR);
-    els.lines.replaceChildren(...narrations.map(({ clip, index }) => createLine(clip, index)));
-    els.lines.hidden = narrations.length === 0;
+    els.lines.replaceChildren();
+    els.lines.hidden = true;
   }
   clearBubbles();
   els.count.textContent = `${page + 1} / ${book.pages.length}`;
@@ -474,7 +511,7 @@ function setupControls() {
     if (event.key === "p" || event.key === "P") setPaused(!paused);
   });
   document.addEventListener("visibilitychange", () => { if (document.hidden) stopVoice(); });
-  window.addEventListener("resize", placeAllBubbles);
+  window.addEventListener("resize", () => { placeAllBubbles(); positionVowel(); });
 
   let startX = null;
   els.book.addEventListener("touchstart", (event) => { startX = event.touches[0].clientX; }, { passive: true });
