@@ -23,6 +23,7 @@
   "pages": [
     {
       "image": "1.webp",
+      "big": "ㅏ",
       "clips": [
         {
           "speaker": "narrator",
@@ -48,6 +49,7 @@
     },
     {
       "image": "2.webp",
+      "big": "ㅏ  →  ㅑ",
       "clips": [
         {
           "speaker": "narrator",
@@ -83,6 +85,7 @@
     },
     {
       "image": "3.webp",
+      "big": "ㅓ  →  ㅕ",
       "clips": [
         {
           "speaker": "narrator",
@@ -118,6 +121,7 @@
     },
     {
       "image": "4.webp",
+      "big": "ㅗ  →  ㅛ",
       "clips": [
         {
           "speaker": "narrator",
@@ -158,6 +162,7 @@
     },
     {
       "image": "5.webp",
+      "big": "ㅜ  →  ㅠ",
       "clips": [
         {
           "speaker": "narrator",
@@ -193,6 +198,7 @@
     },
     {
       "image": "6.webp",
+      "big": "ㅏ  →  ㅐ",
       "clips": [
         {
           "speaker": "narrator",
@@ -238,6 +244,7 @@
     },
     {
       "image": "7.webp",
+      "big": "ㅓ  →  ㅔ",
       "clips": [
         {
           "speaker": "narrator",
@@ -278,6 +285,7 @@
     },
     {
       "image": "8.webp",
+      "big": "ㅑ · ㅕ · ㅛ · ㅠ · ㅐ · ㅔ",
       "clips": [
         {
           "speaker": "narrator",
