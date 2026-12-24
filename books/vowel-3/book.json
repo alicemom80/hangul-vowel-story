@@ -4,7 +4,7 @@
   "series": "모음편",
   "level": 3,
   "ages": "4~6세",
-  "cover": "1.webp",
+  "cover": "1.webp?v=4",
   "captions": "one",
   "talk": [
     {
@@ -22,7 +22,7 @@
   ],
   "pages": [
     {
-      "image": "1.webp",
+      "image": "1.webp?v=4",
       "clips": [
         {
           "speaker": "narrator",
@@ -367,7 +367,7 @@
       ]
     },
     {
-      "image": "7.webp",
+      "image": "7.webp?v=4",
       "clips": [
         {
           "speaker": "narrator",
